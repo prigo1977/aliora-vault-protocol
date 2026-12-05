@@ -7,7 +7,7 @@
 ## Verified Mainnet Contracts (BNB Smart Chain)
 - **BOIL Time-Decay Vault:** `0xc555a815E3864b7b75997A607062714746eA4F04`
 - **MAG7 Tech & Volatility Vault:** `0xc250211F1AF3de5C6486903B004F679b0aCa9334`
-- **ALOR Multi-Asset Vault:** `0xc555C57B27F1c3A8c41c6bE406b4E7223B4E4F04`
+- **ALOR Multi-Asset Vault:** `0xef084929164d10842635d2b29c8a6b421b0d521e`
 
 ## Links
 - Live App: https://alioravault.com
